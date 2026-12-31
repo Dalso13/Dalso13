@@ -19,7 +19,6 @@
 <p align="center">
   <img src="https://img.shields.io/badge/iOS-000000?style=flat-square&logo=apple&logoColor=white"/>
   <img src="https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white"/>
-  <img src="https://img.shields.io/badge/11_Languages-555555?style=flat-square"/>
 </p>
 
 <br/>
